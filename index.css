@@ -13,7 +13,7 @@ body {
 
 
 .navbar {
-  background-color: #1e293b;
+  background-color: #0f172a;
   color: #fff;
   padding: 15px 40px;
   display: flex;
@@ -96,7 +96,7 @@ body {
 
 .card {
   background: #ffffff;
-  padding: 25px;
+  padding: 40px;
   border-radius: 10px;
   border-top: 4px solid #2563eb;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
